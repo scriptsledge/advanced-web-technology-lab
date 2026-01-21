@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Exp 5</title>
+    <style>
+        body { font-family: sans-serif; color: #4c4f69; text-align: center; }
+        form { border: 2px solid #1e66f5; padding: 15px; width: 280px; margin: 20px auto; border-radius: 8px; }
+        input, select { width: 90%; margin: 5px 0 10px; padding: 5px; border: 1px solid #ccd0da; }
+        label { color: #d20f39; font-weight: bold; display: block; text-align: left; margin-left: 10px; }
+        button { width: 95%; background: #40a02b; color: #fff; padding: 8px; border: 0; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <form>
+        <h3>Employee Registration</h3>
+        <label>Full Name:</label> <input type="text" name="n" required>
+        <label>Designation:</label>
+        <select name="d">
+            <option>AI Engineer</option> <option>Web Developer</option>
+        </select>
+        <label>Work Phone (Model):</label> <input type="text" name="p" placeholder="e.g. Pixel 8">
+        <label>Salary Expectation:</label> <input type="number" name="s">
+        <button type="submit">Register Employee</button>
+    </form>
+</body>
+</html>

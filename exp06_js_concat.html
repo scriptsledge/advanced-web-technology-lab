@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Exp 6</title>
+    <style>
+        body { font-family: sans-serif; text-align: center; color: #4c4f69; margin-top: 50px; }
+        div { border: 2px dashed #8839ef; display: inline-block; padding: 20px; }
+        #res { background: #eff1f5; color: #d20f39; padding: 10px; margin-top: 10px; }
+    </style>
+</head>
+<body>
+    <div>
+        <h2>JS Concatenation</h2>
+        <div id="res"></div>
+    </div>
+    <script>
+        var s1 = "Web Tech", s2 = " Lab";
+        var r1 = s1 + s2;              // Operator
+        var r2 = s1.concat(s2, " V");  // Method
+        document.getElementById("res").innerHTML = "1: " + r1 + "<br>2: " + r2;
+    </script>
+</body>
+</html>
